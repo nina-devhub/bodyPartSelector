@@ -1,0 +1,100 @@
+$color: #283659;
+
+html {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.injuredBodyparts {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  min-width: 900px;
+}
+
+.header {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: $color;
+  color: white;
+  font-size: 50px;
+}
+
+.body {
+  overflow: auto;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+.footer {
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  background-color: $color;
+  color: white;
+  font-size: 20px;
+  padding: 10px 30px;
+  align-items: center;
+}
+
+// Body
+.row {
+  display: flex;
+  margin: 5px;
+  flex: 1;
+}
+
+.row:first-of-type {
+  border-bottom: 1px solid $color;
+  padding-bottom: 10px;
+  min-height: 450px;
+}
+
+.column {
+  width: 33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+.handsDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.rotateBtn {
+  background: none !important;
+  border: none !important;
+}
+
+.icon {
+  font-size: 30px;
+  color: $color;
+}
+
+// Footer
+.footerHeadline {
+  font-size: 30px;
+}
+
+.footerList {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  overflow: auto;
+}
+
+.footerList p {
+  
+}
